@@ -399,4 +399,4 @@ Along the way, I worked with SQL, data cleaning, classification, clustering, reg
 
 The most interesting part was connecting these pieces instead of keeping them as separate tasks. The final retention copilot uses the earlier churn predictions and subscriber information along with policy documents to generate retention briefs.
 
-Overall, this project gave me practical experience with both machine learning and LLM based applications.
+Overall, this project gave me practical experience with both machine learning and LLM based applications, it was a hands on experience for me.
